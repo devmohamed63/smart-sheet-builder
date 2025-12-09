@@ -1,4 +1,6 @@
-# 📋 منشئ الجداول الذكي - Design Requirements
+# 📋 منشئ الجداول الذكي - Smart Sheet Builder
+
+Web application for creating and managing sheets with Excel and CSV export functionality. Built with Laravel with full Arabic language support and RTL interface.
 
 ## 🎯 نظرة عامة على المشروع
 
@@ -450,4 +452,3 @@
 ---
 
 **ملاحظة**: هذا التصميم يجب أن يكون متجاوب بالكامل ويعمل على جميع الأجهزة والشاشات.
-
