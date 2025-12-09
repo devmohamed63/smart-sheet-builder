@@ -45,4 +45,12 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    /**
+     * Get the sheets for the user.
+     */
+    public function sheets()
+    {
+        return $this->hasMany(Sheet::class);
+    }
 }
