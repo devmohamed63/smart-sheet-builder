@@ -11,6 +11,7 @@
 /.phpunit.cache
 /.vscode
 /.zed
+/.cursorignore
 /auth.json
 /node_modules
 /public/build
